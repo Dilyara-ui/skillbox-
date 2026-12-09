@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skillbox — Каталог курсов</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<header class="nav glass">
+  <a class="logo" href="index.html">Skillbox</a>
+  <button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+  <nav class="menu">
+    <a href="index.html">Главная</a>
+    <a href="catalog.html" class="active">Каталог</a>
+    <a href="#" class="soon">Для детей</a>
+    <a href="about.html">О Skillbox</a>
+    <a href="#" class="soon">Вебинары</a>
+    <a href="#" class="soon">Журнал</a>
+    <a href="#" class="soon">Карьера</a>
+  </nav>
+</header>
+<main>
+<section class="block glass">
+  <a class="back" href="index.html">← На главную</a>
+  <h2>Каталог курсов</h2>
+  <p class="sub">Выбирайте направление и находите курс под свои цели</p>
+  <div class="searchbox"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.500-3.500"/></svg><input id="search" class="search" type="search" placeholder="Поиск по курсам, профессиям и навыкам..." aria-label="Поиск по курсам"></div>
+  <div class="grid" id="grid"></div>
+  <p id="empty" class="empty" hidden>Ничего не нашли. Попробуйте другое слово, например «дизайн».</p>
+</section>
+</main>
+<div class="modal" id="modal" hidden><div class="modal-box glass"><h3 id="m-title"></h3><p id="m-text"></p><button class="btn btn-white" id="m-close">Закрыть</button></div></div>
+<script src="script.js"></script></body></html>

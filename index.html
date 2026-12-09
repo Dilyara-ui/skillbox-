@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skillbox — онлайн-курсы для карьеры</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+
+<header class="nav glass">
+  <a class="logo" href="#home">Skillbox</a>
+  <button class="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+  <nav class="menu">
+    <a href="#home" class="active">Главная</a>
+    <a href="#catalog">Каталог</a>
+    <a href="#about">О Skillbox</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero glass">
+  <div class="hero-text">
+    <span class="pill">Новый набор уже открыт</span>
+    <h1>Учитесь<br>с Skillbox</h1>
+    <p>Онлайн-курсы для карьеры, творчества и жизни</p>
+    <div class="btns">
+      <a href="#catalog" class="btn btn-white">Выбрать курс</a>
+      <button class="btn btn-ghost" data-modal="Расскажем о платформе и поможем выбрать курс.">О платформе</button>
+    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="circle c-purple"></div><div class="circle c-gold"></div>
+    <img src="img/hero.png" alt="" onerror="this.remove()">
+    <div class="float f1">🎨 UX/UI</div><div class="float f2">🐍 Python</div><div class="float f3">📈 Data</div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="stat glass"><b data-count="1800" data-suffix="+">0</b><span>курсов и профессий</span></div>
+  <div class="stat glass"><b data-count="4.8" data-dec="1">0</b><span>рейтинг от студентов</span></div>
+  <div class="stat glass"><b data-count="1.5" data-dec="1" data-suffix=" млн">0</b><span>студентов уже учатся</span></div>
+  <div class="stat glass"><b>№1</b><span>по обучению онлайн</span></div>
+</section>
+
+<section id="catalog" class="block glass">
+  <h2>Каталог курсов</h2>
+  <p class="sub">Выбирайте направление и находите курс под свои цели</p>
+  <input id="search" class="search" type="search" placeholder="Поиск по курсам, профессиям и навыкам…" aria-label="Поиск по курсам">
+  <div class="chips">
+    <button class="chip on" data-cat="all">Все</button>
+    <button class="chip" data-cat="design">Дизайн</button>
+    <button class="chip" data-cat="code">Программирование</button>
+    <button class="chip" data-cat="business">Бизнес</button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p id="empty" class="empty" hidden>Ничего не нашли. Попробуйте другое слово, например «дизайн».</p>
+</section>
+
+<section id="about" class="hero glass about">
+  <div class="hero-text">
+    <h1 class="h-md">Skillbox.<br>Платформа онлайн-курсов №1 в Казахстане</h1>
+    <p>Не важно, где вы находитесь и сколько вам лет. Здесь вы найдёте себя, своё профессиональное призвание и получите навыки в самых разных, востребованных направлениях с поддержкой и мотивацией от экспертов.</p>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="circle c-purple"></div><div class="circle c-gold"></div>
+    <img src="img/about.png" alt="" onerror="this.remove()">
+  </div>
+</section>
+
+<section id="contacts" class="block glass">
+  <h2>Записаться на консультацию</h2>
+  <p class="sub">Оставьте почту, и мы поможем подобрать курс</p>
+  <form id="form" class="form">
+    <input id="email" type="email" placeholder="you@mail.com" required aria-label="Электронная почта">
+    <button class="btn btn-white" type="submit">Отправить</button>
+  </form>
+  <p id="msg" class="msg" role="status"></p>
+</section>
+</main>
+
+<footer>© 2026 Skillbox · учебный проект</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box glass">
+    <h3 id="m-title">Курс</h3><p id="m-text"></p>
+    <button class="btn btn-white" id="m-close">Закрыть</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -28,6 +28,10 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.hidden=true});
 const burger=$('.burger'),menu=$('.menu');
 burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
 menu.onclick=()=>menu.classList.remove('open');
+// подсветка активного пункта меню при прокрутке
+const links=[...document.querySelectorAll('.menu a[href^="#"]:not(.soon)')];
+['home','catalog','about'].forEach(id=>{const el=document.getElementById(id);if(!el)return;
+ new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.hash==='#'+id))}),{rootMargin:'-40% 0px -55% 0px'}).observe(el)});
 // счётчики
 const io=new IntersectionObserver(es=>es.forEach(e=>{
  if(!e.isIntersecting)return;io.unobserve(e.target);
